@@ -1,0 +1,15 @@
+# Generated MATLAB results and temporary work
+Results/
+tmp/
+.agents/
+
+# MATLAB editor, code-generation, and crash artifacts
+*.asv
+*.m~
+slprj/
+codegen/
+matlab_crash_dump.*
+
+# OS metadata
+Thumbs.db
+Desktop.ini
